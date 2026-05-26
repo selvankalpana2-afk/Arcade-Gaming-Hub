@@ -1,0 +1,6 @@
+{
+  "name": "Arcade Gaming Hub",
+  "description": "A premium retro-modern arcade gaming portal featuring fully playable, interactive client-side mini-games with high scores and synthesizer sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
